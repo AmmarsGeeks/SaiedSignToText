@@ -1,0 +1,10 @@
+Pillow
+cvzone
+opencv-python
+mediapipe
+arabic-reshaper
+python-bidi
+tensorflow
+keras
+numpy
+firebase-admin
