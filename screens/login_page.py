@@ -35,7 +35,7 @@ class LoginPage(tk.Frame):
             return
         
         try:
-            API_KEY = "AIzaSyCfGE8wrbYav2bzdAEtkwqT5zUPx4HdM64"
+            API_KEY = "your_api_key_here"
             url = f"https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key={API_KEY}"
             response = requests.post(url, json={
                 "email": email,
